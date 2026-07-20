@@ -1,0 +1,14 @@
+export { HeroSection } from './HeroSection';
+export { AboutSection } from './AboutSection';
+export { TimelineSection } from './TimelineSection';
+export { ExperienceSection } from './ExperienceSection';
+export { InternshipSection } from './InternshipSection';
+export { SkillsSection } from './SkillsSection';
+export { TechStackSection } from './TechStackSection';
+export { ProjectsSection } from './ProjectsSection';
+export { CertificatesSection } from './CertificatesSection';
+export { LearningSection } from './LearningSection';
+export { ServicesSection } from './ServicesSection';
+export { CodingProfilesSection } from './CodingProfilesSection';
+export { ResumeSection } from './ResumeSection';
+export { ContactSection } from './ContactSection';
